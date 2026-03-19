@@ -1,0 +1,23 @@
+{
+  "plan": "Pro",
+  "updatedAt": "2026-03-19T12:00:00.000Z",
+  "included": {
+    "usedUsd": 8.5,
+    "limitUsd": 20,
+    "label": "Included API usage"
+  },
+  "meters": [
+    { "id": "tab", "label": "Tab completion", "used": 72, "limit": 100, "unit": "%" },
+    { "id": "agent", "label": "Agent", "used": 41, "limit": 100, "unit": "%" }
+  ],
+  "series": [
+    { "t": "2026-03-13", "value": 1.1 },
+    { "t": "2026-03-14", "value": 0.9 },
+    { "t": "2026-03-15", "value": 1.4 },
+    { "t": "2026-03-16", "value": 1.2 },
+    { "t": "2026-03-17", "value": 0.8 },
+    { "t": "2026-03-18", "value": 1.0 },
+    { "t": "2026-03-19", "value": 1.3 }
+  ],
+  "notes": "Example file — replace with values from your Cursor dashboard or automation."
+}

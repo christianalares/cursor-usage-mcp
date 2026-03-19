@@ -1,0 +1,43 @@
+{
+  "name": "cursor-usage-mcp",
+  "version": "1.0.0",
+  "description": "MCP server with mcp-ui chart for Cursor usage (configure JSON or URL)",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "cursor-usage-mcp": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/christianalares/cursor-usage-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "cursor",
+    "mcp-ui",
+    "usage"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/christianalares/cursor-usage-mcp/issues"
+  },
+  "homepage": "https://github.com/christianalares/cursor-usage-mcp#readme",
+  "dependencies": {
+    "@mcp-ui/server": "^6.1.0",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
